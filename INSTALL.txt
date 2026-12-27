@@ -1,0 +1,26 @@
+BBCR-Genetics+
+==============
+A BepInEx 5 (Mono) UI/character reskin mod for Baldi's Basics Classic Remastered.
+Requires your own copy of the game. Unofficial mod - not affiliated with Basically Games.
+
+WHAT'S IN THE RELEASE
+- BBCR.GeneticsPlus-v1.0.0-full.zip  complete drop-in: bundles BepInEx 5.4.23.6 x64 + the mod.
+- BBCR.GeneticsPlus-v1.0.0.zip       mod only: assumes BepInEx 5.4.23.6 x64 is already installed.
+- SHA256SUMS.txt                 checksums for both zips.
+
+INSTALL (full package)
+1. Close the game.
+2. Extract the zip into your game folder:
+   ...\steamapps\common\Baldi's Basics Classic Remastered\
+   (winhttp.dll, doorstop_config.ini, .doorstop_version and BepInEx\ must end up next to BALDI.exe)
+3. Launch the game normally.
+
+INSTALL (mod only)
+1. Install BepInEx 5.4.23.6 x64 into the game folder (https://github.com/BepInEx/BepInEx/releases).
+2. Extract the zip into the game folder so that BepInEx\plugins\BBCR.GeneticsPlus\BBCR.GeneticsPlus.dll exists.
+3. Launch the game normally.
+
+AFTER INSTALL
+- Config:  BepInEx\config\bbcr.geneticsplus.cfg  (created on first launch; every feature can be toggled)
+- Log:     BepInEx\LogOutput.log             (look for "[BBCR-Genetics+] Harmony patch applied: ...")
+- Art:     BepInEx\plugins\BBCR.GeneticsPlus\Reskin\  (loose PNG/audio replacements, see README.md)

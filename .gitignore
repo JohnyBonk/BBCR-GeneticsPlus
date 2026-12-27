@@ -1,0 +1,13 @@
+# Local dev tooling (vendored compiler / reference assemblies / probe dumps)
+_tools/
+_probe/
+
+# Release packages (built by package.ps1, attached to GitHub Releases)
+release/
+
+# OS / editor junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vs/
+*.user
